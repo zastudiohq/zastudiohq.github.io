@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curbside Wrench | Mobile Mechanic in Tulsa - We Come to You (Demo)</title>
+<meta name="description" content="Demo website concept by ZA Studio for a mobile mechanic business.">
+<meta name="robots" content="noindex">
+<style>
+:root{--navy:#0b1b2b;--navy2:#12283d;--y:#ffc532;--y2:#f5b400;--ink:#0b1b2b;--mute:#5d6b7a;--line:#e3e8ee;--bg:#f4f6f8}
+*{box-sizing:border-box}
+.hero-in>*,.g3>*,.g4>*,.two>*,.r2>*{min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{background:var(--y);color:var(--navy);font-size:13px;text-align:center;padding:8px 12px;font-weight:600}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.2px}
+.logo i{width:36px;height:36px;border-radius:50%;background:var(--y);display:grid;place-items:center}
+.nl{display:flex;gap:26px;font-size:15px;color:#b9c6d3}.nl a{text-decoration:none}.nl a:hover{color:#fff}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;font-weight:800;font-size:15px;text-decoration:none;cursor:pointer;font-family:inherit}
+.b.y{background:var(--y);color:var(--navy)}.b.y:hover{background:var(--y2)}
+.b.o{background:transparent;color:#fff;border:1.5px solid #3a5168}
+.hero{background:var(--navy);color:#fff;padding:56px 0 0;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;right:-200px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(255,197,50,.18),transparent 65%)}
+.hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;position:relative}
+.tag{display:inline-block;background:rgba(255,197,50,.12);color:var(--y);border:1px solid rgba(255,197,50,.35);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+h1{font-size:56px;line-height:1.02;letter-spacing:-1.6px;margin:18px 0 16px}
+h1 em{font-style:normal;color:var(--y)}
+.lead{font-size:19px;color:#c3cfdb;margin:0 0 26px;max-width:520px}
+.zip{display:flex;gap:8px;background:#fff;border-radius:999px;padding:6px;max-width:460px}
+.zip input{flex:1;min-width:0;height:44px;margin:0;border:0;font:inherit;font-size:16px;padding:0 14px;outline:none;color:var(--ink);background:transparent}
+.zipmsg{min-height:24px;margin:10px 0 0;font-size:14px;color:#c3cfdb}
+.stats{display:flex;gap:30px;margin:26px 0 48px;flex-wrap:wrap}
+.stats b{display:block;font-size:28px;color:#fff;letter-spacing:-.5px}.stats span{color:#91a3b6;font-size:14px}
+.van{align-self:end}
+.van svg{width:100%;height:auto;display:block}
+section{padding:76px 0}
+.k{color:#b07d00;font-weight:800;font-size:13px;letter-spacing:1.3px;text-transform:uppercase}
+h2{font-size:38px;letter-spacing:-.9px;line-height:1.12;margin:8px 0 12px}
+.sub{color:var(--mute);max-width:620px;margin:0 0 36px;font-size:17px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.c{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.c h4{margin:0 0 6px;font-size:18px}.c p{margin:0;color:var(--mute);font-size:15px}
+.num{width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--y);display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+.price{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed var(--line);padding:14px 0;gap:12px}
+.price span{color:var(--mute);font-size:15px}.price b{font-size:17px;white-space:nowrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.dark{background:var(--navy);color:#fff}.dark .sub{color:#a9b8c7}.dark .k{color:var(--y)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--navy2);border:1px solid #23405b;border-radius:999px;padding:9px 16px;font-size:15px}
+.st{color:var(--y2);letter-spacing:1px}
+.rv p{margin:10px 0 14px;color:#33465a}
+.who{font-weight:700;font-size:14px}.who span{color:var(--mute);font-weight:500}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+form.c h3{margin:0 0 4px;font-size:22px}form.c>p{margin:0 0 18px}
+label{display:block;font-size:13px;font-weight:700;margin:0 0 6px;color:#33465a}
+input,select{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:15px;margin-bottom:14px;background:#fff}
+input:focus,select:focus{outline:2px solid var(--y);border-color:var(--y2)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form.c .b{width:100%}
+.zip .b{flex:none}
+.ok{display:none;background:#fff8e1;border:1px solid #ffe08a;border-radius:12px;padding:12px;font-size:14px;margin-top:12px}
+footer{background:var(--navy);color:#8ea0b3;font-size:14px;padding:34px 0 100px}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.bar{display:none}
+@media(max-width:920px){.hero-in,.two{grid-template-columns:minmax(0,1fr)}.g4{grid-template-columns:1fr 1fr}.g3{grid-template-columns:minmax(0,1fr)}.nl{display:none}h1{font-size:42px}.van{max-width:520px}}
+@media(max-width:600px){h1{font-size:36px}h2{font-size:29px}.lead{font-size:17px}section{padding:54px 0}.g4{grid-template-columns:minmax(0,1fr)}.nav .b{display:none}.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:20px;margin-bottom:28px}.stats b{font-size:22px}.r2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy)}.bar .b{flex:1}}
+</style>
+</head>
+<body>
+<div class="demo">Demo website - a concept by ZA Studio. Curbside Wrench is a made-up business.</div>
+<header><div class="w nav">
+<a class="logo" href="#"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b1b2b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></i>Curbside Wrench</a>
+<nav class="nl"><a href="#how">How it works</a><a href="#prices">Prices</a><a href="#area">Service area</a><a href="#book">Book</a></nav>
+<a class="b y" href="tel:+19185550177">Call (918) 555-0177</a>
+</div></header>
+
+<div class="hero"><div class="w hero-in">
+<div>
+<span class="tag">Mobile mechanic · Tulsa metro</span>
+<h1>Your car fixed in <em>your driveway.</em></h1>
+<p class="lead">Skip the tow truck and the waiting room. A certified mechanic comes to your home or office with the parts and tools to fix it on the spot.</p>
+<form class="zip" onsubmit="event.preventDefault();const z=this.z.value.trim();document.getElementById('zm').textContent=/^74\d{3}$/.test(z)?'✔ Good news: we come to '+z+'. Book below for a same-day visit.':'Enter a Tulsa-area ZIP code, like 74105.';">
+<input name="z" inputmode="numeric" maxlength="5" placeholder="Enter your ZIP code" aria-label="ZIP code"><button class="b y" type="submit">Check</button>
+</form>
+<p class="zipmsg" id="zm">We cover Tulsa, Broken Arrow, Jenks, Bixby and Owasso.</p>
+<div class="stats"><div><b>4.9★</b><span>Google rating</span></div><div><b>Same day</b><span>most repairs</span></div><div><b>$0</b><span>trip fee in Tulsa</span></div></div>
+</div>
+<div class="van"><svg viewBox="0 0 520 300" aria-hidden="true">
+<ellipse cx="260" cy="286" rx="230" ry="12" fill="#06111c"/>
+<path d="M40 230V120c0-22 18-40 40-40h250l70 62 60 14c20 5 30 18 30 38v36z" fill="#ffc532"/>
+<path d="M330 80l70 62H330z" fill="#0b1b2b" opacity=".85"/>
+<rect x="62" y="105" width="250" height="70" rx="10" fill="#0b1b2b" opacity=".9"/>
+<text x="185" y="147" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="20" fill="#ffc532">CURBSIDE WRENCH</text>
+<rect x="40" y="200" width="450" height="30" fill="#f5b400"/>
+<circle cx="130" cy="236" r="40" fill="#0b1b2b"/><circle cx="130" cy="236" r="17" fill="#8ea0b3"/>
+<circle cx="400" cy="236" r="40" fill="#0b1b2b"/><circle cx="400" cy="236" r="17" fill="#8ea0b3"/>
+<rect x="470" y="170" width="22" height="12" rx="4" fill="#fff6d6"/>
+</svg></div>
+</div></div>
+
+<section id="how"><div class="w">
+<div class="k">How it works</div><h2>Three steps. Zero waiting rooms.</h2>
+<p class="sub">Most jobs take under two hours, and you can keep working while we do.</p>
+<div class="g3">
+<div class="c"><div class="num">1</div><h4>Book in 60 seconds</h4><p>Tell us the car, the problem and where it's parked.</p></div>
+<div class="c"><div class="num">2</div><h4>We text a quote</h4><p>A fixed price before we arrive. No surprises, no upselling.</p></div>
+<div class="c"><div class="num">3</div><h4>We fix it where it sits</h4><p>Pay by card when the job is done. 12-month parts and labor warranty.</p></div>
+</div></div></section>
+
+<section id="prices" style="padding-top:0"><div class="w two">
+<div><div class="k">Prices</div><h2>Shop quality, without the shop markup</h2>
+<p class="sub">No rent for a building means lower prices for you. Prices include parts and labor for most cars.</p>
+<div class="c">
+<div class="price"><span>Battery replacement</span><b>from $149</b></div>
+<div class="price"><span>Brake pads (per axle)</span><b>from $169</b></div>
+<div class="price"><span>Starter or alternator</span><b>from $289</b></div>
+<div class="price"><span>Diagnostic visit</span><b>$79, waived with repair</b></div>
+<div class="price" style="border:0"><span>Pre-purchase inspection</span><b>$99</b></div>
+</div></div>
+<form class="c" id="book" onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.querySelector('button').textContent='Request sent';">
+<h3>Book a mechanic</h3><p style="color:var(--mute)">We text you a fixed quote within 15 minutes.</p>
+<div class="r2"><div><label for="n">Name</label><input id="n" required placeholder="Your name"></div><div><label for="p">Phone</label><input id="p" required type="tel" placeholder="(918) 000-0000"></div></div>
+<label for="a">Where is the car?</label><input id="a" placeholder="Street address or ZIP">
+<label for="v">Vehicle</label><input id="v" placeholder="e.g. 2015 Ford F-150">
+<label for="pr">What's wrong?</label><select id="pr"><option>Won't start</option><option>Brakes squeaking or grinding</option><option>Check engine light</option><option>Battery or charging</option><option>Something else</option></select>
+<button class="b y" type="submit">Get my quote</button>
+<div class="ok">Demo only: on a live site this would text the mechanic right away.</div>
+</form>
+</div></section>
+
+<section class="dark" id="area"><div class="w">
+<div class="k">Service area</div><h2>We come to you across the Tulsa metro</h2>
+<p class="sub">Home, office, apartment lot or the side of the road. If you can park there, we can fix it there.</p>
+<div class="chips"><span>Tulsa</span><span>Broken Arrow</span><span>Jenks</span><span>Bixby</span><span>Owasso</span><span>Sand Springs</span><span>Sapulpa</span><span>Glenpool</span></div>
+</div></section>
+
+<section><div class="w">
+<div class="k">Reviews</div><h2>Drivers love not going to the shop</h2>
+<p class="sub">Your real Google reviews would show here, updated automatically.</p>
+<div class="g3">
+<div class="c rv"><span class="st">★★★★★</span><p>"Car died in my work parking lot. He showed up within two hours and had a new battery in before my lunch break ended."</p><div class="who">Sample review <span>· Google</span></div></div>
+<div class="c rv"><span class="st">★★★★★</span><p>"Brakes done in my driveway while I put the kids to bed. Cheaper than the dealer quote, too."</p><div class="who">Sample review <span>· Google</span></div></div>
+<div class="c rv"><span class="st">★★★★★</span><p>"Texted a price up front and stuck to it. This is the only way I'm getting my car fixed from now on."</p><div class="who">Sample review <span>· Google</span></div></div>
+</div>
+<p class="note">Reviews on this demo are samples written to show the layout.</p>
+</div></section>
+
+<footer><div class="w"><div>© 2026 Curbside Wrench (fictional) · Tulsa, OK</div><div>Demo website by ZA Studio</div></div></footer>
+<div class="bar"><a class="b o" href="#book">Book</a><a class="b y" href="tel:+19185550177">Call now</a></div>
+</body>
+</html>

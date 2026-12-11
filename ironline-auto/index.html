@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ironline Auto Care | Honest Auto Repair in Tulsa, OK (Demo)</title>
+<meta name="description" content="Demo website concept by ZA Studio for an independent auto repair shop.">
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#14171c;--ink2:#3b4350;--mute:#6b7480;--line:#e4e7ec;--bg:#f6f7f9;--card:#fff;--brand:#e8590c;--brand2:#c2410c;--dark:#0f1318}
+*{box-sizing:border-box}
+.hero .wrap>*,.grid3>*,.steps>*,.split>*,.row2>*{min-width:0}
+body{overflow-x:hidden}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{background:var(--dark);color:#cfd5dd;font-size:13px;text-align:center;padding:8px 12px}
+.demo b{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.3px;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:9px;background:var(--brand);display:grid;place-items:center}
+.links{display:flex;gap:26px;font-size:15px;color:var(--ink2)}
+.links a{text-decoration:none}.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:10px;padding:12px 18px;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--brand);color:#fff}.btn.p:hover{background:var(--brand2)}
+.btn.g{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,#ffedd5 0,transparent 60%),linear-gradient(#fff,var(--bg));padding:64px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--ink2)}
+.stars{color:#f59e0b;letter-spacing:1px}
+h1{font-size:52px;line-height:1.05;letter-spacing:-1.5px;margin:18px 0 16px}
+h1 span{color:var(--brand)}
+.lead{font-size:19px;color:var(--ink2);max-width:540px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;margin-top:28px;color:var(--mute);font-size:14px;flex-wrap:wrap}
+.trust div{display:flex;align-items:center;gap:7px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(16,24,40,.06)}
+.book{padding:26px}
+.book h3{margin:0 0 4px;font-size:21px}.book p{margin:0 0 18px;color:var(--mute);font-size:14px}
+label{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin:0 0 6px}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;font-size:15px;background:#fff;margin-bottom:14px}
+input:focus,select:focus,textarea:focus{outline:2px solid #fdba74;border-color:var(--brand)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.book .btn{width:100%;justify-content:center}
+.ok{display:none;background:#ecfdf3;border:1px solid #abefc6;color:#067647;border-radius:10px;padding:12px;font-size:14px;margin-top:12px}
+section{padding:72px 0}
+.eyebrow{color:var(--brand);font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+h2{font-size:36px;letter-spacing:-.8px;margin:8px 0 12px;line-height:1.15}
+.sub{color:var(--ink2);max-width:620px;margin:0 0 36px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{padding:24px}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:#fff7ed;display:grid;place-items:center;margin-bottom:14px}
+.svc h4{margin:0 0 6px;font-size:18px}.svc p{margin:0;color:var(--mute);font-size:15px}
+.svc .price{margin-top:12px;font-weight:700;font-size:14px;color:var(--ink2)}
+.band{background:var(--dark);color:#fff}
+.band .sub{color:#aab3bf}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{border:1px solid #262d36;border-radius:16px;padding:22px;background:#151a21}
+.step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--brand);margin-bottom:12px}
+.step h4{margin:0 0 6px}.step p{margin:0;color:#aab3bf;font-size:15px}
+.rev{padding:22px}.rev p{margin:10px 0 14px;color:var(--ink2)}
+.rev .who{font-weight:700;font-size:14px}.rev .who span{color:var(--mute);font-weight:500}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.info{padding:28px}
+.info h3{margin:0 0 16px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;color:var(--ink2)}
+.today{font-weight:700;color:var(--brand)}
+.map{min-height:300px;border-radius:16px;overflow:hidden;position:relative;background:
+linear-gradient(90deg,#e9edf2 1px,transparent 1px) 0 0/40px 40px,linear-gradient(#e9edf2 1px,transparent 1px) 0 0/40px 40px,#f3f5f8}
+.map:before{content:"";position:absolute;left:-10%;top:55%;width:120%;height:18px;background:#fff;transform:rotate(-8deg);box-shadow:0 0 0 1px #dfe3e8}
+.map:after{content:"";position:absolute;left:48%;top:-10%;width:16px;height:120%;background:#fff;transform:rotate(12deg);box-shadow:0 0 0 1px #dfe3e8}
+.pin{position:absolute;left:50%;top:46%;transform:translate(-50%,-100%);z-index:2;text-align:center}
+.pin div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px;box-shadow:0 8px 20px rgba(0,0,0,.1);margin-bottom:6px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--brand);font-size:22px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:10px 0 0;color:var(--ink2)}
+.final{background:linear-gradient(135deg,var(--brand),#f97316);color:#fff;border-radius:20px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.final h2{margin:0;color:#fff}.final p{margin:6px 0 0;opacity:.9}
+.final .btn{background:#fff;color:var(--brand2)}
+footer{padding:36px 0 100px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:900px){
+.hero .wrap,.split{grid-template-columns:minmax(0,1fr)}
+.grid3{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}
+h1{font-size:40px}.links{display:none}
+}
+@media(max-width:600px){
+.grid3,.steps{grid-template-columns:minmax(0,1fr)}
+.row2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.trust{gap:8px 16px}
+h1{font-size:34px}h2{font-size:28px}.lead{font-size:17px}
+section{padding:52px 0}.hero{padding:36px 0 40px}
+.nav .btn{display:none}
+.callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.callbar .btn{flex:1;justify-content:center}
+.final{padding:28px}
+}
+</style>
+</head>
+<body>
+<div class="demo"><b>Demo website</b> - a concept by ZA Studio. Ironline Auto Care is a made-up business.</div>
+<header><div class="wrap nav">
+<a class="logo" href="#"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></i>Ironline Auto Care</a>
+<nav class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#visit">Visit us</a></nav>
+<a class="btn p" href="tel:+19185550142"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(918) 555-0142</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<span class="pill"><span class="stars">★★★★★</span> 4.9 on Google · family owned since 2009</span>
+<h1>Honest auto repair, <span>done right the first time.</span></h1>
+<p class="lead">ASE-certified mechanics in midtown Tulsa. We show you the problem, give you a written quote, and only fix what you approve.</p>
+<div class="cta"><a class="btn p" href="#book">Book a repair</a><a class="btn g" href="tel:+19185550142">Call (918) 555-0142</a></div>
+<div class="trust"><div>✔ 24-month / 24k-mile warranty</div><div>✔ Free check-engine scan</div><div>✔ Same-day on most jobs</div></div>
+</div>
+<form class="card book" id="book" onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.querySelector('button').textContent='Request sent';">
+<h3>Book a repair</h3><p>Pick a time. We confirm by text within 15 minutes.</p>
+<div class="row2"><div><label for="n">Name</label><input id="n" required placeholder="Your name"></div><div><label for="ph">Phone</label><input id="ph" required type="tel" placeholder="(918) 000-0000"></div></div>
+<label for="car">Vehicle</label><input id="car" placeholder="e.g. 2017 Honda Accord">
+<div class="row2"><div><label for="s">Service</label><select id="s"><option>Check engine light</option><option>Brakes</option><option>Oil change</option><option>A/C repair</option><option>Something else</option></select></div><div><label for="d">Day</label><input id="d" type="date"></div></div>
+<button class="btn p" type="submit">Request appointment</button>
+<div class="ok">Demo only: on a live site this request would text the shop instantly.</div>
+</form>
+</div></div>
+
+<section id="services"><div class="wrap">
+<div class="eyebrow">Services</div><h2>Everything your car needs, under one roof</h2>
+<p class="sub">Up-front prices on the common jobs, so you know the number before you hand over the keys.</p>
+<div class="grid3">
+<div class="card svc"><div class="ic">🔧</div><h4>Check engine diagnostics</h4><p>Computer scan plus a real inspection, explained in plain English.</p><div class="price">Free scan</div></div>
+<div class="card svc"><div class="ic">🛑</div><h4>Brakes</h4><p>Pads, rotors, calipers and fluid. We measure and show you the wear.</p><div class="price">From $149 per axle</div></div>
+<div class="card svc"><div class="ic">🛢️</div><h4>Oil change</h4><p>Full synthetic, filter, fluid top-off and a 27-point check.</p><div class="price">From $59</div></div>
+<div class="card svc"><div class="ic">❄️</div><h4>A/C and heating</h4><p>Leak tests, recharge and compressor repair before the Tulsa heat hits.</p><div class="price">From $119</div></div>
+<div class="card svc"><div class="ic">⚙️</div><h4>Engine and transmission</h4><p>From timing belts to rebuilds, with a written estimate first.</p><div class="price">Free estimate</div></div>
+<div class="card svc"><div class="ic">🔋</div><h4>Batteries and electrical</h4><p>Starters, alternators, wiring and dash warning lights.</p><div class="price">Free battery test</div></div>
+</div></div></section>
+
+<section class="band" id="how"><div class="wrap">
+<div class="eyebrow">How it works</div><h2>No surprises on your bill</h2>
+<p class="sub">The four steps every car goes through at our shop.</p>
+<div class="steps">
+<div class="step"><b>1</b><h4>Book online</h4><p>Pick a time in 30 seconds, or call us.</p></div>
+<div class="step"><b>2</b><h4>We inspect</h4><p>You get photos of the problem, sent by text.</p></div>
+<div class="step"><b>3</b><h4>You approve</h4><p>A written quote. Nothing is fixed without your OK.</p></div>
+<div class="step"><b>4</b><h4>Drive away</h4><p>Backed by a 24-month, 24,000-mile warranty.</p></div>
+</div></div></section>
+
+<section id="reviews"><div class="wrap">
+<div class="eyebrow">Reviews</div><h2>Tulsa drivers trust us with their cars</h2>
+<p class="sub">Your real Google reviews would show here, updated automatically.</p>
+<div class="grid3">
+<div class="card rev"><span class="stars">★★★★★</span><p>"They sent me photos of my worn brakes before doing anything. Fair price and done the same afternoon."</p><div class="who">Sample review <span>· Google</span></div></div>
+<div class="card rev"><span class="stars">★★★★★</span><p>"Another shop quoted me a new transmission. These guys found a bad sensor and saved me thousands."</p><div class="who">Sample review <span>· Google</span></div></div>
+<div class="card rev"><span class="stars">★★★★★</span><p>"Booked online at 7am, car was ready by lunch. Finally a mechanic I don't have to second-guess."</p><div class="who">Sample review <span>· Google</span></div></div>
+</div>
+<p class="note">Reviews on this demo are samples written to show the layout.</p>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap split">
+<div class="card info"><h3>Hours and location</h3>
+<table class="hours" id="hrs">
+<tr><td>Monday</td><td>7:30 AM - 6:00 PM</td></tr><tr><td>Tuesday</td><td>7:30 AM - 6:00 PM</td></tr><tr><td>Wednesday</td><td>7:30 AM - 6:00 PM</td></tr><tr><td>Thursday</td><td>7:30 AM - 6:00 PM</td></tr><tr><td>Friday</td><td>7:30 AM - 6:00 PM</td></tr><tr><td>Saturday</td><td>8:00 AM - 2:00 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr>
+</table>
+<p style="margin:18px 0 0;color:var(--ink2)">1200 S Example Ave, Tulsa, OK<br><a href="tel:+19185550142">(918) 555-0142</a></p>
+</div>
+<div class="card map"><div class="pin"><div>Ironline Auto Care</div><svg width="30" height="38" viewBox="0 0 24 30"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20.5 12 30 12 30s12-9.5 12-18.3C24 5.2 18.6 0 12 0z" fill="#e8590c"/><circle cx="12" cy="11.5" r="4.5" fill="#fff"/></svg></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap" style="max-width:820px">
+<div class="eyebrow">FAQ</div><h2>Questions we get every day</h2>
+<details open><summary>Do I need an appointment?</summary><p>Walk-ins are welcome, but booking online guarantees your spot and usually gets your car done the same day.</p></details>
+<details><summary>Do you work on all makes?</summary><p>Yes: domestic, Asian and European cars, light trucks and SUVs.</p></details>
+<details><summary>What does the warranty cover?</summary><p>Parts and labor on every repair for 24 months or 24,000 miles, whichever comes first.</p></details>
+<details><summary>Can I wait while you work?</summary><p>Yes. Our waiting room has Wi-Fi, coffee and a desk if you need to work.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="final">
+<div><h2>Check engine light on?</h2><p>Bring it in today for a free scan. No appointment needed.</p></div>
+<a class="btn" href="#book">Book a free scan</a>
+</div></div></section>
+
+<footer><div class="wrap"><div>© 2026 Ironline Auto Care (fictional) · Tulsa, OK</div><div>Demo website by ZA Studio</div></div></footer>
+<div class="callbar"><a class="btn g" href="#book">Book online</a><a class="btn p" href="tel:+19185550142">Call now</a></div>
+<script>const d=new Date().getDay();const r=document.querySelectorAll('#hrs tr')[(d+6)%7];if(r)r.classList.add('today');</script>
+</body>
+</html>
