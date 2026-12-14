@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oydin Home | Мебель в Ташкенте (Demo)</title>
+<meta name="description" content="Demo website concept by ZA Studio for a furniture and home brand in Uzbekistan.">
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#1d1a17;--ink2:#4a443d;--mute:#7a7268;--line:#e9e3da;--bg:#faf7f2;--card:#fff;--brand:#0f5c4d;--brand2:#0b4a3e;--gold:#c8913a;--dark:#14231f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.demo{background:var(--dark);color:#c9d3cf;font-size:13px;text-align:center;padding:8px 12px}.demo b{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-weight:800;font-size:21px;letter-spacing:-.4px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:50%;background:var(--brand);display:grid;place-items:center;color:#fff;font-style:normal;font-size:17px}
+.links{display:flex;gap:24px;font-size:15px;color:var(--ink2)}.links a{text-decoration:none}.links a:hover{color:var(--brand)}
+.right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{border:0;background:none;padding:7px 12px;font:inherit;font-size:13px;font-weight:700;color:var(--mute);cursor:pointer}
+.lang button.on{background:var(--brand);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 18px;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--brand);color:#fff}.btn.p:hover{background:var(--brand2)}
+.btn.g{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.tg{background:#229ed9;color:#fff}
+.hero{padding:56px 0 48px;background:radial-gradient(900px 420px at 90% 0,#efe3cf 0,transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--ink2)}
+h1{font-size:50px;line-height:1.06;letter-spacing:-1.4px;margin:16px 0 14px}h1 .hl{color:var(--brand)}
+.lead{font-size:19px;color:var(--ink2);margin:0 0 26px;max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:26px;color:var(--mute);font-size:14px}
+.room{position:relative;aspect-ratio:5/4;border-radius:24px;overflow:hidden;background:linear-gradient(#efe6d8 0 62%,#d9c7ab 62%)}
+.room .win{position:absolute;left:8%;top:9%;width:30%;height:40%;border-radius:10px;background:linear-gradient(160deg,#fdf6e8,#e9dcc4);box-shadow:inset 0 0 0 6px #fff}
+.room .art{position:absolute;right:12%;top:13%;width:22%;height:24%;border-radius:6px;background:linear-gradient(135deg,var(--gold),#e7c48a);box-shadow:0 0 0 6px #fff,0 10px 20px rgba(0,0,0,.08)}
+.room .sofa{position:absolute;left:14%;right:10%;bottom:18%;height:26%}
+.sofa .back{position:absolute;left:4%;right:4%;top:0;height:60%;background:var(--brand);border-radius:22px 22px 8px 8px}
+.sofa .seat{position:absolute;left:0;right:0;bottom:12%;height:45%;background:#13705e;border-radius:16px}
+.sofa .leg{position:absolute;bottom:0;width:4%;height:14%;background:#5b4630;border-radius:2px}
+.room .lamp{position:absolute;right:5%;bottom:18%;width:3px;height:44%;background:#3a3129}
+.room .lamp:before{content:"";position:absolute;top:-22px;left:-22px;width:46px;height:30px;background:#f3d9a4;border-radius:24px 24px 4px 4px}
+.room .tag{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 10px 24px rgba(0,0,0,.1);font-size:14px}
+.room .tag b{display:block;font-size:17px}
+section{padding:68px 0}
+.eyebrow{color:var(--brand);font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+h2{font-size:36px;letter-spacing:-.8px;margin:8px 0 12px;line-height:1.15}
+.sub{color:var(--ink2);max-width:640px;margin:0 0 30px}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 12px;text-align:center;font-weight:700;font-size:15px;text-decoration:none}
+.cat span{display:block;font-size:30px;margin-bottom:8px}
+.cat:hover{border-color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.prod{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;font-size:64px}
+.prod .b{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod h4{margin:0;font-size:17px}
+.prod .sz{color:var(--mute);font-size:14px}
+.price{font-weight:800;font-size:19px;margin-top:4px}
+.inst{font-size:13px;color:var(--brand);font-weight:700;background:#e7f3ef;border-radius:8px;padding:4px 8px;align-self:flex-start}
+.prod .btn{margin-top:auto;padding:10px 14px;font-size:14px}
+.badge{position:absolute;margin:12px;background:var(--gold);color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px}
+.band{background:var(--dark);color:#fff}.band .sub{color:#a9b8b3}.band .eyebrow{color:#6fd1b4}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.f{border:1px solid #2a3b36;border-radius:16px;padding:22px;background:#1a2c27}
+.f b{display:block;font-size:26px;margin-bottom:10px}.f h4{margin:0 0 6px}.f p{margin:0;color:#a9b8b3;font-size:15px}
+.shops{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.shop h4{margin:0 0 6px;font-size:18px}.shop p{margin:0 0 4px;color:var(--ink2);font-size:15px}
+.shop .open{color:var(--brand);font-weight:700;font-size:14px;margin-top:8px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--brand);font-size:22px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:10px 0 0;color:var(--ink2)}
+.final{background:linear-gradient(135deg,var(--brand),#178a73);color:#fff;border-radius:22px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.final h2{margin:0;color:#fff}.final p{margin:6px 0 0;opacity:.9}
+.final .btn{background:#fff;color:var(--brand2)}
+footer{padding:34px 0 100px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.callbar{display:none}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--dark);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;display:none;z-index:40;max-width:90vw;text-align:center}
+@media(max-width:980px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cats{grid-template-columns:repeat(3,1fr)}.feat,.shops{grid-template-columns:1fr 1fr}h1{font-size:40px}.links{display:none}}
+@media(max-width:600px){h1{font-size:33px}h2{font-size:27px}.lead{font-size:17px}section{padding:50px 0}.hero{padding:30px 0 36px}
+.grid{gap:12px}.prod .b{padding:12px}.prod h4{font-size:15px}.price{font-size:16px}.inst{font-size:12px;white-space:nowrap;padding:4px 6px}.ph{font-size:48px}
+.feat,.shops{grid-template-columns:minmax(0,1fr)}.nav .btn{display:none}
+.callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.callbar .btn{flex:1}.final{padding:28px}}
+</style>
+</head>
+<body>
+<div class="demo"><b>Demo</b> - <span data-ru="концепт сайта от ZA Studio. Oydin Home - вымышленный бренд, контакты и цены - примеры." data-uz="ZA Studio tomonidan tayyorlangan sayt namunasi. Oydin Home - o'ylab topilgan brend, kontakt va narxlar - namuna.">концепт сайта от ZA Studio. Oydin Home - вымышленный бренд, контакты и цены - примеры.</span></div>
+
+<header><div class="wrap nav">
+<a class="logo" href="#"><i>◐</i>Oydin Home</a>
+<nav class="links">
+<a href="#catalog" data-ru="Каталог" data-uz="Katalog">Каталог</a>
+<a href="#why" data-ru="Доставка и рассрочка" data-uz="Yetkazish va muddatli to'lov">Доставка и рассрочка</a>
+<a href="#shops" data-ru="Шоурумы" data-uz="Shourumlar">Шоурумы</a>
+<a href="#faq" data-ru="Вопросы" data-uz="Savollar">Вопросы</a>
+</nav>
+<div class="right">
+<div class="lang"><button class="on" data-l="ru">RU</button><button data-l="uz">UZ</button></div>
+<a class="btn tg order" href="#" data-ru="Написать в Telegram" data-uz="Telegramga yozish">Написать в Telegram</a>
+</div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<span class="pill">★★★★★ <span data-ru="4.9 на Uzum · 12 000+ заказов" data-uz="Uzumda 4.9 · 12 000+ buyurtma">4.9 на Uzum · 12 000+ заказов</span></span>
+<h1><span data-ru="Мебель, в которой" data-uz="Uyingizni">Мебель, в которой</span> <span class="hl" data-ru="хочется жить." data-uz="go'zal qiladigan mebel.">хочется жить.</span></h1>
+<p class="lead" data-ru="Диваны, кухни и спальни собственного производства в Ташкенте. Доставка и сборка по всему Узбекистану, рассрочка от 0% без переплат." data-uz="Toshkentda o'zimiz ishlab chiqargan divanlar, oshxona va yotoqxona mebellari. O'zbekiston bo'ylab yetkazib berish va yig'ib berish, 0% dan muddatli to'lov.">Диваны, кухни и спальни собственного производства в Ташкенте. Доставка и сборка по всему Узбекистану, рассрочка от 0% без переплат.</p>
+<div class="cta"><a class="btn p" href="#catalog" data-ru="Смотреть каталог" data-uz="Katalogni ko'rish">Смотреть каталог</a><a class="btn g" href="#shops" data-ru="Адреса шоурумов" data-uz="Shourum manzillari">Адреса шоурумов</a></div>
+<div class="trust"><div data-ru="✔ Гарантия 24 месяца" data-uz="✔ 24 oy kafolat">✔ Гарантия 24 месяца</div><div data-ru="✔ Бесплатная доставка по Ташкенту" data-uz="✔ Toshkent bo'ylab bepul yetkazish">✔ Бесплатная доставка по Ташкенту</div><div data-ru="✔ Uzum Nasiya, Alif, Payme" data-uz="✔ Uzum Nasiya, Alif, Payme">✔ Uzum Nasiya, Alif, Payme</div></div>
+</div>
+<div class="room" aria-hidden="true">
+<div class="win"></div><div class="art"></div>
+<div class="sofa"><div class="back"></div><div class="seat"></div><div class="leg" style="left:6%"></div><div class="leg" style="right:6%"></div></div>
+<div class="lamp"></div>
+<div class="tag"><span data-ru="Диван «Бахор»" data-uz="«Bahor» divani">Диван «Бахор»</span><b data-ru="от 4 890 000 сум" data-uz="4 890 000 so'mdan">от 4 890 000 сум</b></div>
+</div>
+</div></div>
+
+<section style="padding-top:20px"><div class="wrap">
+<div class="cats">
+<a class="cat" href="#catalog"><span>🛋️</span><b data-ru="Диваны" data-uz="Divanlar">Диваны</b></a>
+<a class="cat" href="#catalog"><span>🛏️</span><b data-ru="Спальни" data-uz="Yotoqxona">Спальни</b></a>
+<a class="cat" href="#catalog"><span>🍽️</span><b data-ru="Кухни" data-uz="Oshxona">Кухни</b></a>
+<a class="cat" href="#catalog"><span>🪑</span><b data-ru="Столы и стулья" data-uz="Stol va stullar">Столы и стулья</b></a>
+<a class="cat" href="#catalog"><span>🚪</span><b data-ru="Шкафы" data-uz="Shkaflar">Шкафы</b></a>
+<a class="cat" href="#catalog"><span>🧸</span><b data-ru="Детская" data-uz="Bolalar xonasi">Детская</b></a>
+</div>
+</div></section>
+
+<section id="catalog" style="padding-top:20px"><div class="wrap">
+<div class="eyebrow" data-ru="Хиты продаж" data-uz="Eng ko'p sotilganlar">Хиты продаж</div>
+<h2 data-ru="Цены на сайте, без «уточняйте в директ»" data-uz="Narxlar saytda, «direktda so'rang»siz">Цены на сайте, без «уточняйте в директ»</h2>
+<p class="sub" data-ru="Покупатель видит цену и рассрочку сразу и оформляет заказ в один клик через Telegram." data-uz="Xaridor narx va muddatli to'lovni darhol ko'radi va Telegram orqali bir bosishda buyurtma beradi.">Покупатель видит цену и рассрочку сразу и оформляет заказ в один клик через Telegram.</p>
+<div class="grid">
+<div class="prod"><div class="ph" style="background:linear-gradient(135deg,#dfece7,#c3ddd3)">🛋️</div><span class="badge" data-ru="Хит" data-uz="Xit">Хит</span><div class="b"><h4 data-ru="Диван «Бахор»" data-uz="«Bahor» divani">Диван «Бахор»</h4><div class="sz" data-ru="Угловой, 280 × 180 см, велюр" data-uz="Burchakli, 280 × 180 sm, velyur">Угловой, 280 × 180 см, велюр</div><div class="price" data-ru="4 890 000 сум" data-uz="4 890 000 so'm">4 890 000 сум</div><div class="inst" data-ru="от 408 000 сум/мес" data-uz="oyiga 408 000 so'mdan">от 408 000 сум/мес</div><a class="btn p order" href="#" data-ru="Заказать" data-uz="Buyurtma berish">Заказать</a></div></div>
+<div class="prod"><div class="ph" style="background:linear-gradient(135deg,#f1e6d4,#e4cfae)">🛏️</div><div class="b"><h4 data-ru="Спальня «Ипак»" data-uz="«Ipak» yotoqxonasi">Спальня «Ипак»</h4><div class="sz" data-ru="Кровать 160 × 200, шкаф, 2 тумбы" data-uz="Karavot 160 × 200, shkaf, 2 tumba">Кровать 160 × 200, шкаф, 2 тумбы</div><div class="price" data-ru="11 400 000 сум" data-uz="11 400 000 so'm">11 400 000 сум</div><div class="inst" data-ru="от 950 000 сум/мес" data-uz="oyiga 950 000 so'mdan">от 950 000 сум/мес</div><a class="btn p order" href="#" data-ru="Заказать" data-uz="Buyurtma berish">Заказать</a></div></div>
+<div class="prod"><div class="ph" style="background:linear-gradient(135deg,#e9e4f1,#d3cbe4)">🍽️</div><span class="badge" data-ru="−15%" data-uz="−15%">−15%</span><div class="b"><h4 data-ru="Кухня «Navro'z»" data-uz="«Navro'z» oshxonasi">Кухня «Navro'z»</h4><div class="sz" data-ru="Прямая, 3 м, МДФ эмаль" data-uz="To'g'ri, 3 m, MDF emal">Прямая, 3 м, МДФ эмаль</div><div class="price" data-ru="8 950 000 сум" data-uz="8 950 000 so'm">8 950 000 сум</div><div class="inst" data-ru="от 746 000 сум/мес" data-uz="oyiga 746 000 so'mdan">от 746 000 сум/мес</div><a class="btn p order" href="#" data-ru="Заказать" data-uz="Buyurtma berish">Заказать</a></div></div>
+<div class="prod"><div class="ph" style="background:linear-gradient(135deg,#f4e1dc,#e7c4bb)">🪑</div><div class="b"><h4 data-ru="Обеденная группа «Dasturxon»" data-uz="«Dasturxon» ovqatlanish to'plami">Обеденная группа «Dasturxon»</h4><div class="sz" data-ru="Стол 180 см + 6 стульев" data-uz="180 sm stol + 6 ta stul">Стол 180 см + 6 стульев</div><div class="price" data-ru="6 200 000 сум" data-uz="6 200 000 so'm">6 200 000 сум</div><div class="inst" data-ru="от 517 000 сум/мес" data-uz="oyiga 517 000 so'mdan">от 517 000 сум/мес</div><a class="btn p order" href="#" data-ru="Заказать" data-uz="Buyurtma berish">Заказать</a></div></div>
+</div>
+</div></section>
+
+<section class="band" id="why"><div class="wrap">
+<div class="eyebrow" data-ru="Почему мы" data-uz="Nega biz">Почему мы</div>
+<h2 data-ru="Купить мебель так же просто, как на Uzum" data-uz="Mebel sotib olish Uzumdagidek oson">Купить мебель так же просто, как на Uzum</h2>
+<p class="sub" data-ru="Только без комиссии маркетплейса: заказы приходят напрямую вам." data-uz="Faqat marketpleys komissiyasisiz: buyurtmalar to'g'ridan-to'g'ri sizga keladi.">Только без комиссии маркетплейса: заказы приходят напрямую вам.</p>
+<div class="feat">
+<div class="f"><b>🚚</b><h4 data-ru="Доставка и сборка" data-uz="Yetkazish va yig'ish">Доставка и сборка</h4><p data-ru="Бесплатно по Ташкенту, по регионам - от 2 дней." data-uz="Toshkent bo'ylab bepul, viloyatlarga - 2 kundan.">Бесплатно по Ташкенту, по регионам - от 2 дней.</p></div>
+<div class="f"><b>💳</b><h4 data-ru="Рассрочка 0%" data-uz="0% muddatli to'lov">Рассрочка 0%</h4><p data-ru="Uzum Nasiya, Alif и банки, оформление за 15 минут." data-uz="Uzum Nasiya, Alif va banklar, 15 daqiqada rasmiylashtirish.">Uzum Nasiya, Alif и банки, оформление за 15 минут.</p></div>
+<div class="f"><b>🏭</b><h4 data-ru="Своё производство" data-uz="O'z ishlab chiqarishimiz">Своё производство</h4><p data-ru="Изготовим по вашим размерам и в нужном цвете." data-uz="O'lchamingiz va rangingizga moslab tayyorlaymiz.">Изготовим по вашим размерам и в нужном цвете.</p></div>
+<div class="f"><b>🛡️</b><h4 data-ru="Гарантия 24 месяца" data-uz="24 oy kafolat">Гарантия 24 месяца</h4><p data-ru="На каркас, механизмы и фурнитуру." data-uz="Karkas, mexanizm va furnituraga.">На каркас, механизмы и фурнитуру.</p></div>
+</div>
+</div></section>
+
+<section id="shops"><div class="wrap">
+<div class="eyebrow" data-ru="Шоурумы" data-uz="Shourumlar">Шоурумы</div>
+<h2 data-ru="Приходите посидеть на диване до покупки" data-uz="Sotib olishdan oldin divanda o'tirib ko'ring">Приходите посидеть на диване до покупки</h2>
+<p class="sub" data-ru="Адреса ниже - примеры. На вашем сайте здесь будут ваши шоурумы с картой Яндекса." data-uz="Quyidagi manzillar - namuna. Saytingizda bu yerda Yandex xaritasi bilan shourumlaringiz bo'ladi.">Адреса ниже - примеры. На вашем сайте здесь будут ваши шоурумы с картой Яндекса.</p>
+<div class="shops">
+<div class="shop"><h4 data-ru="Юнусабад" data-uz="Yunusobod">Юнусабад</h4><p data-ru="ул. Примерная, 1" data-uz="Namuna ko'chasi, 1">ул. Примерная, 1</p><p class="open" data-ru="Ежедневно 10:00 - 20:00" data-uz="Har kuni 10:00 - 20:00">Ежедневно 10:00 - 20:00</p></div>
+<div class="shop"><h4 data-ru="Чиланзар" data-uz="Chilonzor">Чиланзар</h4><p data-ru="ул. Примерная, 2" data-uz="Namuna ko'chasi, 2">ул. Примерная, 2</p><p class="open" data-ru="Ежедневно 10:00 - 20:00" data-uz="Har kuni 10:00 - 20:00">Ежедневно 10:00 - 20:00</p></div>
+<div class="shop"><h4 data-ru="Мирзо-Улугбек" data-uz="Mirzo Ulug'bek">Мирзо-Улугбек</h4><p data-ru="ул. Примерная, 3" data-uz="Namuna ko'chasi, 3">ул. Примерная, 3</p><p class="open" data-ru="Ежедневно 10:00 - 20:00" data-uz="Har kuni 10:00 - 20:00">Ежедневно 10:00 - 20:00</p></div>
+</div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap" style="max-width:820px">
+<div class="eyebrow" data-ru="Вопросы" data-uz="Savollar">Вопросы</div>
+<h2 data-ru="Частые вопросы" data-uz="Ko'p beriladigan savollar">Частые вопросы</h2>
+<details open><summary data-ru="Можно оформить рассрочку без первого взноса?" data-uz="Boshlang'ich to'lovsiz muddatli to'lov mumkinmi?">Можно оформить рассрочку без первого взноса?</summary><p data-ru="Да, через Uzum Nasiya или Alif на 6, 12 или 24 месяца. Нужен только паспорт или ID-карта." data-uz="Ha, Uzum Nasiya yoki Alif orqali 6, 12 yoki 24 oyga. Faqat pasport yoki ID-karta kerak.">Да, через Uzum Nasiya или Alif на 6, 12 или 24 месяца. Нужен только паспорт или ID-карта.</p></details>
+<details><summary data-ru="Доставляете в регионы?" data-uz="Viloyatlarga yetkazib berasizmi?">Доставляете в регионы?</summary><p data-ru="Да, во все области Узбекистана. Сроки и стоимость менеджер назовёт в Telegram." data-uz="Ha, O'zbekistonning barcha viloyatlariga. Muddat va narxni menejer Telegramda aytadi.">Да, во все области Узбекистана. Сроки и стоимость менеджер назовёт в Telegram.</p></details>
+<details><summary data-ru="Можно изменить размер или цвет?" data-uz="O'lcham yoki rangni o'zgartirish mumkinmi?">Можно изменить размер или цвет?</summary><p data-ru="Да, мы производим мебель сами и делаем её по вашим размерам." data-uz="Ha, mebelni o'zimiz ishlab chiqaramiz va o'lchamingizga moslab tayyorlaymiz.">Да, мы производим мебель сами и делаем её по вашим размерам.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="final">
+<div><h2 data-ru="Не нашли нужную модель?" data-uz="Kerakli modelni topmadingizmi?">Не нашли нужную модель?</h2><p data-ru="Пришлите фото в Telegram, и мы рассчитаем цену за 30 минут." data-uz="Rasmini Telegramga yuboring, 30 daqiqada narxini hisoblab beramiz.">Пришлите фото в Telegram, и мы рассчитаем цену за 30 минут.</p></div>
+<a class="btn order" href="#" data-ru="Написать в Telegram" data-uz="Telegramga yozish">Написать в Telegram</a>
+</div></div></section>
+
+<footer><div class="wrap"><div data-ru="© 2026 Oydin Home (вымышленный бренд) · Ташкент" data-uz="© 2026 Oydin Home (o'ylab topilgan brend) · Toshkent">© 2026 Oydin Home (вымышленный бренд) · Ташкент</div><div data-ru="Демо-сайт от ZA Studio" data-uz="ZA Studio namuna sayti">Демо-сайт от ZA Studio</div></div></footer>
+<div class="callbar"><a class="btn g" href="#catalog" data-ru="Каталог" data-uz="Katalog">Каталог</a><a class="btn tg order" href="#" data-ru="Telegram" data-uz="Telegram">Telegram</a></div>
+<div class="toast" id="toast"></div>
+
+<script>
+let lang='ru';
+function setLang(l){lang=l;document.documentElement.lang=l==='uz'?'uz':'ru';
+document.querySelectorAll('[data-'+l+']').forEach(e=>{e.textContent=e.getAttribute('data-'+l)});
+document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+document.title=l==='uz'?"Oydin Home | Toshkentda mebel (Demo)":"Oydin Home | Мебель в Ташкенте (Demo)";}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+document.querySelectorAll('.order').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById('toast');
+t.textContent=lang==='uz'?"Demo: haqiqiy saytda bu tugma tovar nomi bilan Telegram chatini ochadi.":"Демо: на реальном сайте эта кнопка откроет чат в Telegram с названием товара.";
+t.style.display='block';clearTimeout(window._t);window._t=setTimeout(()=>t.style.display='none',3500);}));
+</script>
+</body>
+</html>
