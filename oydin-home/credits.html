@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru" data-type="product" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oydin Home: авторы фотографий</title>
+<meta name="description" content="Авторы, лицензии и источники фотографий на демо-сайте Oydin Home." data-i18n-content="cr-desc">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Oydin Home: мебель от фабрики в Ташкенте">
+<meta property="og:description" content="Диваны, спальни, кухни и обеденные группы своего производства с доставкой по Узбекистану.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f7f5">
+<!-- <link rel="canonical" href="https://[the client's domain]/"> : the canonical waits for a real brand's domain -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f7f7f5; --p-surface: #ebebe8; --p-ink: #000000; --p-muted: #666662;
+  --p-accent: #d0106f; --p-accent-ink: #ffffff; --p-action: #d0106f; --p-action-ink: #ffffff;
+  --p-inv-bg: #000000; --p-inv-surface: #010101; --p-inv-ink: #f7f7f5; --p-inv-muted: #828280;
+  --p-inv-accent: #d0106f; --p-inv-accent-ink: #ffffff; --p-inv-action: #d0106f; --p-inv-action-ink: #ffffff;
+  --font-display: "Onest", system-ui, sans-serif;
+  --font-text: "Onest", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.04em;
+}
+</style>
+<!-- page CSS: the language switch, the brand band's deeper magenta (white words at 7:1), the order toast -->
+<style>
+  ::selection { background: color-mix(in oklab, var(--p-accent) 22%, var(--p-bg)); color: var(--p-ink); }
+  .lang { display: inline-flex; flex: none; border: 1px solid var(--line-strong); border-radius: 999px; padding: 2px; gap: 2px; }
+  .lang button { min-width: 44px; height: 40px; padding: 0 var(--s-3); border: 0; border-radius: 999px; background: transparent; color: var(--muted);
+    font: 500 var(--t-small)/1 var(--font-text); letter-spacing: .02em; cursor: pointer; transition: background-color var(--m-in, 150ms) var(--ease), color var(--m-in, 150ms) var(--ease); }
+  .lang button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .lang button:not([aria-pressed="true"]):hover { color: var(--ink); }
+  .nav__bar > .lang { margin-left: auto; }
+  @media (max-width: 1023px) { .nav__bar > .lang { margin-left: auto; } .nav:not(.is-open) .nav__actions { margin-left: 0; } .nav__bar > .lang ~ .nav__toggle { margin-left: 0; } }
+  .nav.is-open .lang { display: none; }
+  #installments { --p-accent: #a30b56; }
+  .tile__price { margin-top: calc(-1 * var(--s-2)); }
+  .tile__price span { display: block; color: var(--muted); }
+  .districts { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+  .districts > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--s-1) var(--s-5); padding-block: var(--s-4); border-bottom: 1px solid var(--line); }
+  .districts > li:first-child { padding-top: 0; }
+  .districts h3 { font: 500 var(--t-card)/1.3 var(--font-text); letter-spacing: -0.01em; }
+  .districts p { color: var(--muted); grid-column: 1; }
+  .districts .link { grid-column: 2; grid-row: 1 / span 2; }
+  .toast { position: fixed; left: 50%; bottom: calc(var(--s-6) + env(safe-area-inset-bottom)); z-index: 60; width: max-content; max-width: min(92vw, 520px);
+    padding: var(--s-4) var(--s-5); border-radius: var(--r-md); background: var(--p-ink); color: var(--p-bg); font-size: var(--t-small); line-height: 1.45;
+    opacity: 0; transform: translate(-50%, 8px); filter: blur(4px);
+    transition: opacity 200ms cubic-bezier(.22, 1, .36, 1), transform 200ms cubic-bezier(.22, 1, .36, 1), filter 200ms cubic-bezier(.22, 1, .36, 1); }
+  .toast.is-on { opacity: 1; transform: translate(-50%, 0); filter: blur(0); transition-duration: 320ms; }
+  @media (max-width: 639px) { .toast { bottom: calc(var(--bar, 0px) + var(--s-4)); } }
+  @media (prefers-reduced-motion: reduce) { .toast, .toast.is-on { transform: translate(-50%, 0); filter: none; transition: opacity 120ms linear; } }
+</style>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+</head>
+<body data-title-key="cr-title">
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="index.html"><span class="mark" data-mark="ring" aria-hidden="true"></span>Oydin Home</a>
+    <div class="lang" role="group" aria-label="Язык сайта" data-i18n-label="lang-group">
+      <button type="button" data-lang="ru" aria-pressed="true" lang="ru">RU</button>
+      <button type="button" data-lang="uz" aria-pressed="false" lang="uz-Latn">UZ</button>
+    </div>
+  </div>
+</header>
+<main id="top">
+  <section class="credits-list" id="credits" aria-labelledby="credits-h">
+    <div class="wrap stack-6">
+      <h1 id="credits-h" data-i18n="cr-h">Авторы фотографий</h1>
+      <p class="t-lead" data-i18n="cr-p">Фотографии на этом демо-сайте временно заменяют снимки самой мебели. Все взяты с Wikimedia Commons по указанным лицензиям.</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Cozy_living_room_with_a_gray_sofa.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Decorative_arrangement_of_tulips_in_clear_vase_on_table_next_to_brown_sofa_in_modern_living_room_setting.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Cozy_bedroom_with_a_large_bed_and_simple_decor_in_a_modern_home.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:White_modern_kitchen.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Modern_dining_area_with_stylish_table_and_chairs_in_cozy_interior_design.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Fabric_swatches.jpg">Thegreatmutata</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Couch-furniture-living-room-sofa_(24300293356).jpg">www.Pixel.la Free Stock Photos</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Leather_chair_upholstery_by_Eugene_Pik_(2022)_04.jpg">Eugenepik</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tapissier_1.JPG">Traumrune</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:A_person_is_carefully_fitting_a_wooden_leg_into_the_frame_of_furniture_in_a_workshop.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Living_room_(Unsplash).jpg">Jarosław Ceborski jarson</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Sofas_on_the_Metro_Department_Store_at_the_Pacific_Mall_Mandaue_(2024-06-27).jpg">Wide Awake!</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Modern_bedroom_design_with_wooden_mountain_headboard_in_cozy_space.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Carpenter%27s_workshop.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      </ul>
+      <p><a class="link" href="index.html" data-i18n="cr-back">Вернуться на главную</a></p>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer__legal">
+    <span>&copy; 2026 Oydin Home &nbsp; <span data-i18n="demo">Концепт сайта от ZA Studio. Oydin Home - вымышленный бренд, цены и контакты - примеры.</span></span>
+  </div>
+</footer>
+<script src="i18n.js"></script>
+<script type="module" src="assets/system.js"></script>
+</body>
+</html>
